@@ -1,102 +1,104 @@
-# 피클 초급자 자동화 프로젝트: 블로그 편
+# Pickle Beginner Automation Project: Blog Edition
 
-블로그를 하나 열어 글을 쓰는 일에서 시작해, 매일 정해진 시각에 원고가 만들어지고 발행되고 검색에 등록되는 것까지 피클에게 말로 맡기는 실습서입니다. 코드를 짜지 않습니다. 대화창에 문장을 넣고, 피클이 띄우는 카드에 답하고, 결과를 확인하는 일을 매일 반복할 수 있는 형태로 만듭니다.
+**English** · [한국어](README.ko.md)
 
-티스토리 세 곳과 워드프레스 한 곳을 동시에 굴리는 구성을 기준으로 하되, 한 곳만 운영하려는 독자도 그대로 따라올 수 있게 썼습니다.
+A hands-on book that starts with opening one blog and writing a post, and ends with the drafts being written, published and indexed at a set time every day — all handed to Pickle in plain sentences. You write no code. You put a sentence in the chat window, answer the card Pickle shows you, and check the result, in a loop you can repeat every day.
 
-## 이 책에서 얻는 것 세 줄
+The reference setup runs three Tistory blogs and one WordPress site at once, but it is written so a reader running a single blog can follow it as is.
 
-- 티스토리 세 곳과 워드프레스 한 곳에 매일 정해진 시각 자동 발행하는 흐름을 만듭니다.
-- 글 규격표와 발행 전 검수 문장, 예약 간격 설계를 그대로 복사해 씁니다.
-- 애드센스 승인과 구글·네이버·다음 검색 등록, 야간 색인 요청 루틴까지 붙입니다.
+> **Language note** — the book is written in Korean. The full text is free to read on WikiDocs ([book/22343](https://wikidocs.net/book/22343)); this README is the English introduction.
 
-대상 독자: 글은 써 봤지만 블로그를 운영 체계로 만들지 못한 사람, 피클에게 일을 맡기는 방식을 익히려는 사람.
+## What you get in three lines
 
-전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/22343), 6,000원
+- Build a flow that publishes automatically at a set time every day to three Tistory blogs and one WordPress site.
+- Copy the writing standard table, the pre-publish review sentence and the scheduling interval design as they are.
+- Add AdSense approval, registration with Google, Naver and Daum search, and a nightly indexing request routine.
 
-## 목차 미리보기
+**Who it is for:** people who have written posts but never turned a blog into an operating system, and people who want to learn how to delegate work to Pickle.
 
-- 03 — 글의 규격을 피클에게 가르친다
-- 04 — 티스토리에 매일 자동으로 올리기
-- 06 — 애드센스 승인 받고 광고 붙이기
-- 07 — 구글·네이버·다음에 내 블로그 알리기
-- 10 — 실전 프로젝트: 30일 완주
+**Ebook (PDF · EPUB):** [Buy page](https://wikidocs.net/buy/ebook/22343), ₩6,000
 
-함께 읽는 책
+## Table of contents preview
 
-AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본문을 무료로 읽을 수 있고, 전자책으로도 판매합니다.
+- 03 — Teaching Pickle the writing standard
+- 04 — Publishing to Tistory automatically every day
+- 06 — Getting AdSense approval and placing ads
+- 07 — Telling Google, Naver and Daum about your blog
+- 10 — Real project: a 30-day run
 
-- [Claude 기초부터 고급까지 100](https://wikidocs.net/book/19729) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839)
-- [GPT & Codex 기초부터 고급까지 100](https://wikidocs.net/book/20375) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843)
-- [처음 시작하는 Gemini Omni](https://wikidocs.net/book/19471) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153770)
-- [Claude Architect 자격증 준비 가이드](https://wikidocs.net/book/19518) — 8,000원 · [예스24](https://www.yes24.com/product/goods/203153777)
-- [n8n AI 자동화 가이드](https://wikidocs.net/book/19485) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153782)
-- [피클 초급자 자동화 프로젝트: 쇼츠 편](https://wikidocs.net/book/22358) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153793) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
-- [말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩](https://wikidocs.net/book/22421) — 6,000원
+## Questions this book answers
 
----
+- Can blog writing run automatically every day?
+- What do I need to automate Tistory scheduled publishing?
+- What comes first for AdSense approval and search registration?
+- Where do I look when automatically published posts are not picked up by search?
+- How do I run WordPress and Tistory together?
 
-이 책에서 답을 얻는 질문
+## Who this book is for
 
-- 블로그 글쓰기를 매일 자동으로 돌릴 수 있나요
-- 티스토리 예약 발행을 자동화하려면 무엇이 필요한가요
-- 애드센스 승인과 검색 등록은 무엇부터 손봐야 하나요
-- 자동 발행한 글이 검색에서 걸리지 않을 때 어디를 보나요
-- 워드프레스와 티스토리를 함께 운영하려면 어떻게 구성하나요
+- People who have written posts but stopped short of making the blog an operating system
+- People more interested in deciding what should run automatically and what a human should judge than in installing tools
+- People who have failed AdSense approval or search registration several times and want the causes sorted out
+- People new to Pickle who want to learn to delegate work by talking
 
-어떤 독자를 위한 책인가
+## What you take away
 
-- 글은 써 봤지만 블로그를 운영 체계로 만드는 데서 멈춘 사람
-- 자동화 도구를 설치하는 것보다, 무엇을 자동으로 돌리고 무엇을 사람이 판단할지 정하는 데 관심이 있는 사람
-- 애드센스 승인과 검색 등록에서 여러 번 실패한 뒤 원인을 정리하고 싶은 사람
-- 피클(Pickle)을 처음 쓰기 시작해, 말로 지시해 일을 맡기는 방식을 익히려는 사람
+- **Writing standard table** — length, paragraph depth, number of images and number of tags fixed as numbers
+- **Pre-publish review sentence** — a request that automatically catches violations of the standard before publishing
+- **Tistory publishing routine** — an automation that scheduled-publishes ten posts at a set time each day
+- **WordPress publishing routine** — an automation that handles scheduled publishing and re-runs
+- **Search registration status table** — how to read registration state and indexing figures for Google, Naver and Daum
+- **Nightly indexing routine** — a nightly run that requests indexing up to the daily quota and reports results in the morning
+- **30-day operating plan** — what to finish, in what order, in the first month
 
-이 책을 읽고 나면 남는 것
+## Structure
 
-- 글 규격표 — 분량, 문단 계층, 이미지 수, 태그 수를 숫자로 정한 표
-- 발행 전 검수 문장 — 발행 전에 규격 위반을 자동으로 걸러 내는 요청
-- 티스토리 발행 루틴 — 매일 정해진 시각에 10편이 예약 발행되는 자동화
-- 워드프레스 발행 루틴 — 예약 발행과 재실행까지 처리하는 자동화
-- 검색 등록 상태표 — 구글·네이버·다음의 등록 상태와 색인 지표를 읽는 기준
-- 야간 색인 요청 루틴 — 매일 밤 한도까지 색인을 요청하고 아침에 결과를 받는 자동화
-- 30일 운영 계획 — 첫 달에 무엇을 어떤 순서로 끝내는지 정한 일정
+- 00 — Scope, what you need, how to talk to Pickle
+- 01 — How blog income works and what automation changes
+- 02 — Account structure, opening Tistory and WordPress
+- 03 — The writing standard, images and copyright, tags, pre-publish review
+- 04 — Tistory auto-publishing and scheduling intervals
+- 05 — WordPress auto-publishing and search settings
+- 06 — AdSense approval and running ads
+- 07 — Google, Naver and Daum search registration, indexing requests and the nightly routine
+- 08 — Affiliate monetization and disclosure
+- 09 — The daily operation, publishing log, hosting limits
+- 10 — The 30-day real project
+- 11 — Expected questions and answers
+- 12 — Appendix: prompt collection and checklists
 
-구성
+## How to read it
 
-- 00 — 이 책의 범위, 준비물, 피클과 대화하는 방법
-- 01 — 블로그 수익의 구조와 자동화가 바꾸는 범위
-- 02 — 계정 구조, 티스토리와 워드프레스 개설
-- 03 — 글의 규격, 이미지와 저작권, 태그, 발행 전 검수
-- 04 — 티스토리 자동 발행과 예약 간격
-- 05 — 워드프레스 자동 발행과 검색 설정
-- 06 — 애드센스 승인과 광고 운영
-- 07 — 구글·네이버·다음 검색 등록, 색인 요청과 야간 루틴
-- 08 — 제휴 수익화와 고지
-- 09 — 매일 도는 운영, 발행 기록, 호스팅 한도
-- 10 — 30일 실전 프로젝트
-- 11 — 예상문제와 해설
-- 12 — 부록: 프롬프트 모음과 체크리스트
+Every section has the same order:
 
-읽는 방법
+1. A prompt you can paste as it is
+2. What Pickle asks back, and the answer you choose
+3. What you do yourself
+4. The real screen you see when it is done
+5. The sentence to use when it does not work
 
-각 절은 같은 순서로 되어 있습니다.
+Technical background is collected in the reference section at the end of each chapter. If you are in a hurry you can skip it without losing the thread.
 
-1. 그대로 붙여넣을 수 있는 프롬프트
-2. 피클이 되묻는 것과 내가 고르는 답
-3. 내가 직접 하는 일
-4. 끝나면 보이는 실제 화면
-5. 잘 안 될 때 쓰는 문장
+## Basis of the writing
 
-기술적인 배경은 각 장 끝의 참고 절에 모아 두었습니다. 급하면 건너뛰어도 진행에 지장이 없습니다.
+- The reference point is November 2026. Screen layouts and policies are described as they were at that time.
+- Domains, account IDs, email addresses and payment details are masked or replaced with examples. Addresses visible in screenshots are placeholders such as `blog-a.tistory.com` and `blog.example.com`. No photos of faces are used.
+- Figures are given together with the conditions under which they were measured in real operation; they can differ in other environments.
+- The book does not describe the internal structure of any service. It covers only what a user can see and judge on screen, and what can be asked of Pickle in words.
 
-집필 기준
+## Contact
 
-- 기준 시점은 2026년 11월입니다. 화면 구성과 정책은 이 시점의 것을 기준으로 설명했습니다.
-- 도메인, 계정 아이디, 이메일, 결제 정보는 모두 가림 처리하거나 예시 값으로 바꿨습니다. 화면 그림에 남은 주소는 `blog-a.tistory.com`, `blog.example.com` 같은 자리표시자입니다. 사람 얼굴이 나오는 사진도 쓰지 않았습니다.
-- 수치는 실제 운영에서 확인한 값과, 그 값이 나온 조건을 함께 적었습니다. 조건이 다른 환경에서는 숫자가 달라질 수 있습니다.
-- 이 책은 특정 서비스의 내부 구조를 설명하지 않습니다. 사용자가 화면에서 보고 판단할 수 있는 것, 피클에게 말로 시킬 수 있는 것만 다룹니다.
+- Email: leemanrank@gmail.com
+- AI information sharing group chat: https://open.kakao.com/o/s4OEqBai
 
-문의
+## More books from AI_Innovation_Studio
 
-- 이메일: leemanrank@gmail.com
-- 인공지능 정보공유 단톡방 참여 문의: https://open.kakao.com/o/s4OEqBai
+Every book below can be read free on WikiDocs and is also sold as an ebook.
+
+- [Claude: From Beginner to Advanced in 100 Lessons](https://wikidocs.net/book/19729) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153839)
+- [GPT & Codex: From Beginner to Advanced in 100 Lessons](https://wikidocs.net/book/20375) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153843)
+- [Getting Started with Gemini Omni](https://wikidocs.net/book/19471) — ₩9,000 · [Yes24](https://www.yes24.com/product/goods/203153770)
+- [Claude Architect Certification Study Guide](https://wikidocs.net/book/19518) — ₩8,000 · [Yes24](https://www.yes24.com/product/goods/203153777)
+- [n8n AI Automation Guide](https://wikidocs.net/book/19485) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153782)
+- [Pickle Beginner Automation Project: Shorts Edition](https://wikidocs.net/book/22358) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
+- [Android Apps by Talking: Vibe Coding with Google AI Studio](https://wikidocs.net/book/22421) — ₩6,000
