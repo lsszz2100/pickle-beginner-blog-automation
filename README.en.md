@@ -91,6 +91,8 @@ Technical background is collected in the reference section at the end of each ch
 - Email: leemanrank@gmail.com
 - AI information sharing group chat: https://open.kakao.com/o/s4OEqBai
 
+Install Pickle: https://pickle.com/i/DTPK7SW3 (invite code DTPK7SW3 — both sides get one full usage reset ticket when the invitation is completed · Korea, the United States, Japan, Hong Kong, Singapore, Türkiye)
+
 ## More books from AI_Innovation_Studio
 
 Every book below can be read free on WikiDocs and is also sold as an ebook.
