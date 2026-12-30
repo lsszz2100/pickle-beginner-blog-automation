@@ -103,3 +103,5 @@ AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본�
 
 - 이메일: leemanrank@gmail.com
 - 인공지능 정보공유 단톡방 참여 문의: https://open.kakao.com/o/s4OEqBai
+
+피클(Pickle) 설치: https://pickle.com/i/DTPK7SW3 (초대 코드 DTPK7SW3 — 초대를 마치면 양쪽 모두 하루 사용량 전체 초기화 티켓 1장 · 한국·미국·일본·홍콩·싱가포르·튀르키예)
